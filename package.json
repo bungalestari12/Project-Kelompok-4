@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +13,15 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.3.0",
-    "mysql": "^2.18.1"
-  }
+    "mysql": "^2.18.1",
+    "mysql2": "^3.27.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bungalestari12/Kelompok-4-End-Point.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bungalestari12/Kelompok-4-End-Point/issues"
+  },
+  "homepage": "https://github.com/bungalestari12/Kelompok-4-End-Point#readme"
 }

@@ -2,9 +2,11 @@
 const express = require('express');
 const app = express();
 const PORT = 3000;
+const logging = require('./middleware/middleware/logging');
 
 // Middleware untuk membaca JSON
 app.use(express.json());
+app.use(logging);
 
 // Memanggil routes
 const infoRoutes = require('./routes/inforoutes');
@@ -25,7 +27,7 @@ app.use('/pemesanan', pemesananDeleteRoutes);
 // Route utama
 app.get('/', (req, res) => {
     res.json({
-        message: 'Selamat datang di PhotoBook FOUR GROUP',
+        message: 'Selamat datang di PhotoBook',
         status: 'Server berjalan'
     });
 });

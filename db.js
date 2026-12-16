@@ -4,7 +4,7 @@ const connection = mysql.createConnection({
   host: 'localhost',
   user: 'root', //sesuaikan dengan username mysql masing-masing
   password: '', //sesuaikan dengan password mysql masing-masing
-  database: 'photobook', //sesuaikan dengan nama database mysql masing-masing
+  database: 'photobook_db', //sesuaikan dengan nama database mysql masing-masing
   dateStrings: true, //tanggal tampil apa adanya, tidak diubah ke UTC
 });
 
